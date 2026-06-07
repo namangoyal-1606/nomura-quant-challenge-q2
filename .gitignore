@@ -1,0 +1,5 @@
+solution
+__pycache__/
+*.o
+*.pyc
+.DS_Store
